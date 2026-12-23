@@ -32,23 +32,23 @@
       "bench": 245,
       "ssb_squat": 275
     },
-    "de_wave": [0.60, 0.65, 0.70, 0.65, 0.70, 0.75],
+    "de_wave": [0.6, 0.65, 0.7, 0.65, 0.7, 0.75],
     "me_rotation": {
       "lower": [
-        { "name": "Deadlift",      "type": "deadlift" },
-        { "name": "Front Squat",   "type": "squat" },
+        { "name": "Deadlift", "type": "deadlift" },
+        { "name": "Front Squat", "type": "squat" },
         { "name": "Sumo Deadlift", "type": "deadlift" },
-        { "name": "Squat",         "type": "squat" },
-        { "name": "Rack Pull",     "type": "deadlift" },
-        { "name": "SSB Squat",     "type": "squat" }
+        { "name": "Squat", "type": "squat" },
+        { "name": "Rack Pull", "type": "deadlift" },
+        { "name": "SSB Squat", "type": "squat" }
       ],
       "upper": [
-        { "name": "Bench Press",           "type": "bench" },
         { "name": "Slingshot Bench Press", "type": "bench" },
-        { "name": "Overhead Press",        "type": "press" },
-        { "name": "Pause Bench",           "type": "bench" },
-        { "name": "1 Board Bench Press",   "type": "bench" },
-        { "name": "Push Press",            "type": "press" }
+        { "name": "Overhead Press", "type": "press" },
+        { "name": "Pause Bench", "type": "bench" }
+        { "name": "1 Board Bench Press", "type": "bench" },
+        { "name": "Push Press", "type": "press" },
+        { "name": "Bench Press", "type": "bench" },
       ]
     },
     "secondaries": {
