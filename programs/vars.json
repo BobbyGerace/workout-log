@@ -45,10 +45,10 @@
       "upper": [
         { "name": "Slingshot Bench Press", "type": "bench" },
         { "name": "Overhead Press", "type": "press" },
-        { "name": "Pause Bench", "type": "bench" }
+        { "name": "Pause Bench", "type": "bench" },
         { "name": "1 Board Bench Press", "type": "bench" },
         { "name": "Push Press", "type": "press" },
-        { "name": "Bench Press", "type": "bench" },
+        { "name": "Bench Press", "type": "bench" }
       ]
     },
     "secondaries": {
