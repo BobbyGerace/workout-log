@@ -45,7 +45,7 @@
       "upper": [
         { "name": "Slingshot Bench Press", "type": "bench" },
         { "name": "Overhead Press", "type": "press" },
-        { "name": "Pause Bench", "type": "bench" },
+        { "name": "3 Ct Pause Bench", "type": "bench" },
         { "name": "1 Board Bench Press", "type": "bench" },
         { "name": "Push Press", "type": "press" },
         { "name": "Bench Press", "type": "bench" }
@@ -54,7 +54,7 @@
     "secondaries": {
       "squat": "SSB Squat",
       "deadlift": "Sumo Deadlift",
-      "bench": "Pause Bench",
+      "bench": "3 Ct Pause Bench",
       "press": "Behind The Neck Press"
     },
     "exercise_overrides": {}
